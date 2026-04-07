@@ -48,5 +48,4 @@ Join the **[SMF Discord](https://discord.gg/mFY8Wuk)**
 
 ## ❤️ Support the Project
 
-If you enjoy using the addon, you can support development here:
-👉 http://www.buymeacoffee.com/nika_cheese
+If you enjoy using the addon, you can support development [here](http://www.buymeacoffee.com/nika_cheese)
