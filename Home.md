@@ -20,23 +20,11 @@ The SW Toolkit helps streamline common workflows in Blender when working with St
 * [[Installation]]
 * [[.anim Tools]]
 
-### Planned Features
+> Planned Features
+* [[Mesh Importer]]
 * [[Road Tools]]
 * [[Building Generator]]
 * [[Spline Fence Tool]]
-
----
-
-## 🎯 Use Cases
-
-* **.anim Tools**
-  Modify characters, armor, and other `.anim`-based assets
-
-* **Separate by Vertex Color**
-  Clean up and split exported vehicles into usable meshes
-
-* **Color Conversion Tools**
-  Speed up coloring for maps, props, and components
 
 ---
 
