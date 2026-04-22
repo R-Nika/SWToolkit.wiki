@@ -28,9 +28,9 @@ The SW Toolkit helps streamline common workflows in Blender when working with St
 
 ---
 
-## 💬 Support
+## 💬 Feedback & Support
 
-Got questions, suggestions, or issues?
+Got suggestions or issues?
 Join the **[SMF Discord](https://discord.gg/mFY8Wuk)**
 
 ---
