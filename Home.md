@@ -13,8 +13,6 @@ The SW Toolkit helps streamline common workflows in Blender when working with St
 * Cleaning up assets and exported vehicles.
 * Converting between materials and vertex colors
 
-> ⚠️ Note: This addon only modifies **geometry**, not animations.
-
 ---
 
 ## 📚 Documentation
@@ -22,7 +20,10 @@ The SW Toolkit helps streamline common workflows in Blender when working with St
 * [[Installation]]
 * [[.anim Tools]]
 
-* [[Requirements / Notes]]
+### Planned Features
+* [[Road Tools]]
+* [[Building Generator]]
+* [[Spline Fence Tool]]
 
 ---
 
