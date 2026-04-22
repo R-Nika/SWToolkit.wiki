@@ -71,6 +71,7 @@ The addon will automatically notify you when a new update is available.
 
 ---
 
-Need more help?
+## 💬 Feedback & Support
 
-👉 Ask in the **[SMF Discord](https://discord.gg/mFY8Wuk)**
+Got suggestions or issues?
+Join the **[SMF Discord](https://discord.gg/mFY8Wuk)**
