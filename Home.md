@@ -18,8 +18,7 @@ SW Toolkit provides tools for:
 
 - [[Installation]]
 - [[.anim Tools]]
-- [[.mesh Tools]]
-- [[.phys Tools]]
+- [[.mesh / .phys Tools]]
 - [[Color Conversion Tools]]
 
 ## Planned Features
