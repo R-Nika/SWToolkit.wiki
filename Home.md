@@ -1,40 +1,37 @@
 # SW Toolkit Documentation
 
 Welcome to the **SW Toolkit** documentation.
-This addon is designed for **Stormworks modding**, providing tools to simplify asset creation, and `.anim` file geometry editing.
 
----
+The addon provides tools for working with Stormworks `.anim`, `.mesh`, and `.phys` files, along with tools to streamline common asset preparation tasks in Blender.
 
-## 🚀 What is SW Toolkit?
+## What is SW Toolkit?
 
-The SW Toolkit helps streamline common workflows in Blender when working with Stormworks assets, including:
+SW Toolkit provides tools for:
 
-* Editing mesh geometry inside `.anim` files
-* Cleaning up assets and exported vehicles.
-* Converting between materials and vertex colors
+- Importing and exporting `.anim`, `.mesh`, and `.phys` files.
+- Editing mesh geometry inside `.anim` files.
+- Preparing and cleaning up meshes for use in Stormworks.
+- Converting between materials and vertex colors.
+- Separating meshes by vertex color.
 
----
+## Documentation
 
-## 📚 Documentation
+- [[Installation]]
+- [[.anim Tools]]
+- [[.mesh Tools]]
+- [[.phys Tools]]
+- [[Color Conversion Tools]]
 
-* [[Installation]]
-* [[.anim Tools]]
+## Planned Features
 
-> Planned Features
-* [[Mesh Importer]]
-* [[Road Tools]]
-* [[Building Generator]]
-* [[Spline Fence Tool]]
+- [[Road Tools]]
+- [[Building Generator]]
+- [[Spline Fence Tool]]
 
----
+## Support
 
-## 💬 Feedback & Support
+For suggestions, issues, or questions, join the [SMF Discord](https://discord.gg/mFY8Wuk).
 
-Got suggestions or issues?
-Join the **[SMF Discord](https://discord.gg/mFY8Wuk)**
+## Support the Project
 
----
-
-## ❤️ Support the Project
-
-If you enjoy using the addon, you can support development [here](http://www.buymeacoffee.com/nika_cheese)
+If you enjoy using the addon, you can support development [here](http://www.buymeacoffee.com/nika_cheese).
