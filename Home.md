@@ -1,11 +1,5 @@
 # SW Toolkit Documentation
 
-Welcome to the **SW Toolkit** documentation.
-
-The addon provides tools for working with Stormworks `.anim`, `.mesh`, and `.phys` files, along with tools to streamline common asset preparation tasks in Blender.
-
-## What is SW Toolkit?
-
 SW Toolkit provides tools for:
 
 - Importing and exporting `.anim`, `.mesh`, and `.phys` files.
